@@ -1,5 +1,11 @@
 # AdventureWorks Sales Analytics Dashboard
 
+![Executive Dashboard](Screenshots/Executive-Dashboard.png)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![DAX](https://img.shields.io/badge/DAX-005571?style=for-the-badge)
+![Power Query](https://img.shields.io/badge/Power%20Query-217346?style=for-the-badge)
+![Power BI Service](https://img.shields.io/badge/Power%20BI%20Service-F2C811?style=for-the-badge)
+
 ## 📊 Project Overview
 
 The AdventureWorks Sales Analytics Dashboard is an end-to-end Business Intelligence solution built using Power BI. The dashboard enables business users to analyze sales performance, product performance, and customer behavior through interactive visualizations and KPI-driven insights.
@@ -19,6 +25,20 @@ The AdventureWorks Sales Analytics Dashboard is an end-to-end Business Intellige
 - Interactive Slicers
 
 ---
+
+## 📈 Business Insights
+
+The dashboard helps business users to:
+
+- Monitor overall sales performance.
+- Identify top-performing products and categories.
+- Analyze customer purchasing behavior.
+- Compare sales across different regions.
+- Track monthly sales trends.
+- Measure profit and profit margin.
+- Support data-driven business decisions.
+
+  ---
 
 ## 🏗 Data Model
 
@@ -49,6 +69,17 @@ The AdventureWorks Sales Analytics Dashboard is an end-to-end Business Intellige
 - Optimized data types
 - Reusable DAX measures
 - Performance Analyzer optimization
+
+---
+
+## 🎯 Challenges & Solutions
+
+| Challenge | Solution |
+|-----------|----------|
+| Large dataset | Designed an optimized Star Schema |
+| Slow report performance | Removed unused columns and optimized data types |
+| Complex calculations | Created reusable DAX measures |
+| Report usability | Added drill-through, navigation, and interactive slicers |
 
 ---
 
@@ -105,3 +136,26 @@ The AdventureWorks Sales Analytics Dashboard is an end-to-end Business Intellige
 - Dashboard Design
 - Performance Optimization
 - Power BI Service
+
+---
+
+## 📚 Key Learnings
+
+- Power Query for data transformation.
+- Star Schema data modeling.
+- DAX measure development.
+- Report performance optimization.
+- Power BI Service publishing.
+- Scheduled refresh configuration.
+- Interactive dashboard design.
+
+---
+
+## 📬 Contact
+
+**Name:** Muthukrishnan
+
+- Email: muthukrish554@gmail.com
+- GitHub: https://github.com/muthukrish554-sys
+- LinkedIn: https://www.linkedin.com/in/muthu-krishnan-82b5241a0
+- Open to Power BI Developer / Data Analyst opportunities.
