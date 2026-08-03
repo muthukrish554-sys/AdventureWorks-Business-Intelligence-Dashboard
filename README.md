@@ -74,17 +74,17 @@ The AdventureWorks Sales Analytics Dashboard is an end-to-end Business Intellige
 
 ### Executive Dashboard
 
-<img width="1351" height="749" alt="image" src="https://github.com/user-attachments/assets/ff376f10-4ebe-4577-b15f-38904e739e3a" />
+![Executive Dashboard](Screenshots/Executive-Dashboard.png)
 
 
 ### Product Analysis
 
-<img width="1344" height="745" alt="image" src="https://github.com/user-attachments/assets/8dc8cca4-2ad3-48cb-aec3-2807c0f00507" />
+![Product Analysis](Screenshots/Product-Analysis.png)
 
 
 ### Customer Analysis
 
-<img width="1348" height="747" alt="image" src="https://github.com/user-attachments/assets/ee3209c6-3088-403b-9c38-cf4fa16070a6" />
+![Customer Analysis](Screenshots/Customer-Analysis.png)
 
 
 ---
