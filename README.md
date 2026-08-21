@@ -155,7 +155,7 @@ The dashboard helps business users to:
 
 **Name:** Muthukrishnan
 
-- Email: muthukrish554@gmail.com
+- Email: muthukrishnan55official4@gmail.com
 - GitHub: https://github.com/muthukrish554-sys
 - LinkedIn: https://www.linkedin.com/in/muthu-krishnan-82b5241a0
 - Open to Power BI Developer / Data Analyst opportunities.
